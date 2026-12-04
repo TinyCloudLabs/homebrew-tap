@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.29"
+  version "1.26.30"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.29/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "76214030bc1665a1e7b11a0aa9af660649327914e4ee92cce1cf7da52b582eb0"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.30/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "fde8cb7401fa4dfaa92751214f8a886787600039e6e8ac1e72c87036d7ecf8df"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.29/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "7b5cdb9fd9c69d0e998cd91500eefa4ec8036a1dd97b2a811e572fe1c1aca30f"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.30/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "200f04ee161d484d65a4b9182faac869cf7b623393d2ce030849acfc41442cbd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.29/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "09f5230d9a70122c3fce0e9556f9c897603b4aa4a742a5a88f8368401f8f82de"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.30/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b89cccf4b58e738c1d79eb64598401520e2c4d7cd06177b571ca69618efa09d7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.29/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bf882207810fff349a208b4094b22ccd93943554ff3c056f6309d630527fd1b6"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.30/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2ec31bd081afd2a35f35f78459dfb29260fe98f32a81eb091e030664bb5a1b0c"
     end
   end
 
