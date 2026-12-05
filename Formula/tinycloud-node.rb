@@ -47,16 +47,20 @@ class TinycloudNode < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud", "tinycloud-sql-identity"
+      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud-sql-identity"
+      bin.install "tinycloud" => "tinycloud-node"
     end
     if OS.mac? && Hardware::CPU.intel?
-      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud", "tinycloud-sql-identity"
+      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud-sql-identity"
+      bin.install "tinycloud" => "tinycloud-node"
     end
     if OS.linux? && Hardware::CPU.arm?
-      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud", "tinycloud-sql-identity"
+      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud-sql-identity"
+      bin.install "tinycloud" => "tinycloud-node"
     end
     if OS.linux? && Hardware::CPU.intel?
-      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud", "tinycloud-sql-identity"
+      bin.install "export-share-invitation-descriptor", "tc971-static-identity", "tinycloud-sql-identity"
+      bin.install "tinycloud" => "tinycloud-node"
     end
 
     install_binary_aliases!
