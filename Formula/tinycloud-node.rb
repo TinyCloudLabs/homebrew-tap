@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.32"
+  version "1.26.33"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.32/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "4b35b4acedd0e0b230901116d8441234f0988ec536af4f5a084235a1067dc095"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.33/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "f8e60f834c561535791ebc0e1aec723bdc6f8800198722c48bb49268266b9b7d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.32/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "2d6605b868e5b6200fbec9045b42d122ed2cb92a70ec445010bd97a0c77353bb"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.33/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "58dc195ec8d4f75b91355995aed6397a9019400692e42f502b5c5af01734e7d8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.32/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9ae4d3349c4bfa80b7fc3e6c1e21abed31eaee26e974771f9b13adb8d121a9ec"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.33/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c85260a602e530835b2c7a10af0d23958034aaefa12b2b4c1d0c9ef182d9b454"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.32/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f148c4b34e2d884d2145ca00d0a6bb128b71ecd04a020db5a0f03b708d6fa44b"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.33/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8ec56af0d8d31e93976bf1e92c3a0d6bb00e164c3a57f3ebc00891ea98460214"
     end
   end
 
