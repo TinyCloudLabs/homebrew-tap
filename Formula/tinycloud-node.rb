@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.39"
+  version "1.26.40"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.39/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "a053bfc8cccfba94e8ab680c278d9314bfe13ec030fddb0bdd463d6bd4e984ea"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.40/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "475ee3be156319e81a1b13e7482f4b15560458bd3b56e532a6f05aad92cf34e8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.39/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "2705c30ee4d9033bdd261a978e96c28828f1e74a386b834cafe7c279d7a7ed3a"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.40/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "bb0a8f6ea48e2cf94942d86304e3ae829a7cdd0e0f80440cc02bf79dc82a86f0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.39/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1ba93c31517c919980acb78490dd2ca85c83ccdaf179879a35bca3b5ff57a223"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.40/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "59898cf14510f95707a1abd5a79a618e915bfa6db6cf5856b862d25ac4b8a692"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.39/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "194cfd01876c407a0452b3c4e80184002105359c1f0c866052b31d836b745c5f"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.40/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e448ff3354c8495147b88e2f1db9a5538a77ddda20efd955622132e788166c0e"
     end
   end
 
