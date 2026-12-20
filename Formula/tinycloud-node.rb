@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.45"
+  version "1.26.46"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.45/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "c4b841922faf467f0e717846a2f867a45076be1b0f94f6ca04bb9fc55ba22f77"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.46/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "3c2e02553f8ce613a49ca9919a5d0e24b560ce8d147ff74d86b2d6bcf0c3dd2c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.45/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "6f01aa9f2a4436d1f1484e44bff4a520ff94d45aa27d636665c0930b5b074e8a"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.46/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "67c8664e0441e5764ac9f197b4677954f2728550d201977787052c147ffa928e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.45/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f1c4836572d4a16df08c6c05dc79b07c1275ef2fc640cb522a51f97198ed7cce"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.46/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "89f960d1743f6f39a02f67a7b90ddee51b97262c73bd6354e837619fa1d07cb9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.45/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8b1c9e7f0a6003a656f80da63ddb4d259eaf29de8d6eea8bb26104e8099ec6a7"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.46/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1bca2920349a8bb859186707ef207fcb38cf1ad51ec200c9b64247f7000ded63"
     end
   end
 
