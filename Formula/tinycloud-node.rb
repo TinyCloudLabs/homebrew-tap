@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.54"
+  version "1.26.55"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "3e32a8e5f9e88fcdee66e4bbe96b5fc0d8dda346966f75b742b2186ada96ea1c"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.55/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "06e0434298910857c68534e3674ad8722aaa3ac6a455d81eeef809bac56242e0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "1f777cd9a99cbdb4ba2ffb528285f33a9f5ad585a70bf13b3001bbfff196c1e4"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.55/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "2fc705f86fe0b8aeea15827f952aeb1002d8f20387bb13cf0d14cd7903883f89"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "cea8883c7181bd74c5d520ce521c22e08ee9656679bde29eef1cbdeda1a5cf52"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.55/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5cb1301848a942d59bb635baa6717e0c0dc6d63e4cde93306754d6a6c560dcb0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b9de24f90315df31338d6b075b1ab907b7b4961748425911714881bcabeea7e7"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.55/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "52b9637a05be7c187e2b8da09e2f3629325653ef78d4571c00327c3c470337df"
     end
   end
 
