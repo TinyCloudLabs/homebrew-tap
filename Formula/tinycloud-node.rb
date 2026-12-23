@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.53"
+  version "1.26.54"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.53/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "45d72ecb1e1eb5476730508a3d7d627a49f6a74b24225584d0077e4c88ad41db"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "3e32a8e5f9e88fcdee66e4bbe96b5fc0d8dda346966f75b742b2186ada96ea1c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.53/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "79c18636d27f9a186682df31ca912630d38225bccecffabec3a41a98f9c82752"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "1f777cd9a99cbdb4ba2ffb528285f33a9f5ad585a70bf13b3001bbfff196c1e4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.53/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "293fe9baf52df7439ea9bc38d1489b8ca448b272e17c5a0dfa99a6c8a654394e"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "cea8883c7181bd74c5d520ce521c22e08ee9656679bde29eef1cbdeda1a5cf52"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.53/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c2411d64ef93f006aa228204540770f34874fda4c67d19108bbefca75b605a8b"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.54/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b9de24f90315df31338d6b075b1ab907b7b4961748425911714881bcabeea7e7"
     end
   end
 
