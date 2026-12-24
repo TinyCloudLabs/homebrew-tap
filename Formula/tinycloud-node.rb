@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.59"
+  version "1.26.60"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.59/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "ee54b8a72dada46f3d880f73714af659e93b978d13bc47f9eeb7e37d1b562108"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.60/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "70203a30dd70d2764e570812f1ec0471e4ab5fef9524bdd742441a8f54529d54"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.59/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "0783165e2d8044aa7f8d2929fc0e9bc8ee5c7a2697101b0eaab2563bed5ecfed"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.60/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "68f7cb0eb3414903d5c1e798459a483cfcd16d7ac52a7558dbce08bcfa23b09d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.59/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "877e02645df40605e9d077fc0f7b42d2df687f022a097ec92d66213930e13d85"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.60/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8818a9e7fd5f4121757fd2b43fb1b55a4fe0d43cc753d55bd52450b12c9c4471"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.59/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "59bbb534dc835eeb698130474d99bd2819eb1c1f0e9a5824ddf03c07f7dd1bb1"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.60/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f02af646951e1fc3f8a551425f6eedcdf905081199be3f1355494accafb6b0eb"
     end
   end
 
