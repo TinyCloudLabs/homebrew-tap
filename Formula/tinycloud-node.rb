@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.65"
+  version "1.26.66"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.65/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "347e72da8cc799cc48c27fb8628349ddfe2a97bb8e352093d37b97727dcc135f"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.66/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "70de04bc80d9ace4dd7b0282e25af08d08fe5a476784a224075b03722f09313d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.65/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "f76280aeb9b65c0635650c644b30ee23c72f483f9c386cfa3886204a3947c935"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.66/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "31b5158f5b56f315122647e3fccc55bdbd0e6d1e990bbefa39fc96b91d692b0b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.65/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "46585c30973061c23704327177d12fc32d4b713bfd6f9b7a87bd28e5417b5d4b"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.66/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "db46baefc373f13e3476424c984290b3ae654747484a945b1dcf433da685d090"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.65/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f522f48c18e444c477ae0049b506c0ab782423c78b016db7fe7ac57a0ee15cb0"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.66/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6542689378599ba9ab979687ba38d585677ada8ee6aacb489b885c86e0844e96"
     end
   end
 
