@@ -1,25 +1,25 @@
 class TinycloudNode < Formula
   desc "TinyCloud Protocol Node"
   homepage "https://github.com/TinyCloudLabs/tinycloud-node"
-  version "1.26.68"
+  version "1.26.69"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.68/tinycloud-node-aarch64-apple-darwin.tar.xz"
-      sha256 "ad41e3ccc31a50af6dd73efada31b59effc220390abc2f0e5d44d59d16327920"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.69/tinycloud-node-aarch64-apple-darwin.tar.xz"
+      sha256 "da0b3ace48116553cb15b55ae06b729f662c0c7d1293be4eb1aafc378f5837b2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.68/tinycloud-node-x86_64-apple-darwin.tar.xz"
-      sha256 "cf29266efd2fa301d835cc72003a3bca8e822872f4b59e1f2b52384763e5de09"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.69/tinycloud-node-x86_64-apple-darwin.tar.xz"
+      sha256 "0bcb89aaaaed517bf19857e008173ad766ebc89d02220bb8ea8af58c2ba3c362"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.68/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4f2279d01b3bfabff17a196205e62572e81939d204fba5eab50c2a8729b146a1"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.69/tinycloud-node-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "85698e8719623c06fd67302160ed00bb60726245462a5c0dc731dc8619fe1a90"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.68/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0a14d0d743fa7b4c87ea45087e4f7c568858de33f915ae14606059b12c99bc94"
+      url "https://github.com/TinyCloudLabs/tinycloud-node/releases/download/v1.26.69/tinycloud-node-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7200977c81affca86955575aca1c392bba930242e36087169152cbc2ab5feadd"
     end
   end
 
